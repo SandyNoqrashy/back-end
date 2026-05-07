@@ -7,10 +7,6 @@ const delCourse = async (courseName) => {
   try {
     const data = await fs2.readFile(filePath, "utf-8");
     const newData = JSON.parse(data);
-    const delData = newData.filter(
-      (course) => course.courseName.toLowerCase() !== courseName.toLowerCase(),
-    );
-
     const found = newData.some(
       (course) => course.courseName.toLowerCase() == courseName.toLowerCase(),
     );
