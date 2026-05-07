@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b66e72fd-4a54-4cd3-b9a9-2b4f2edc37d6",
+    "courseName": "react",
+    "price": "500"
+  },
+  {
+    "id": "d4e4317e-a3ac-4224-accd-52c1d5be42c9",
+    "courseName": "js",
+    "price": "4000"
+  },
+  {
+    "id": "d35555cc-3db7-4e9f-b672-ac313ffb7954",
+    "courseName": "css",
+    "price": "100"
+  }
+]
